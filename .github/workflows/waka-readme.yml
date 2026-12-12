@@ -1,17 +1,54 @@
+```yaml
 name: Waka Readme
 
 on:
-  # for manual workflow trigger
   workflow_dispatch:
   schedule:
-    # runs at 12 AM UTC (5:30 AM IST)
+    # Runs daily at 12 AM UTC
     - cron: "0 0 * * *"
 
 jobs:
   update-readme:
     name: WakaReadme DevMetrics
     runs-on: ubuntu-latest
+
     steps:
-      - uses: athul/waka-readme@master # this action name
+      - uses: athul/waka-readme@master # do NOT replace
+
         with:
+          # Authentication
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+
+          # Meta
+          API_BASE_URL: https://wakatime.com/api
+          REPOSITORY: YOUR_GITHUB_USERNAME/YOUR_REPOSITORY_NAME
+
+          # Display
+          SHOW_TITLE: true
+          SECTION_NAME: waka
+          BLOCKS: " ░▒▓█"
+          CODE_LANG: rust
+
+          # Statistics
+          TIME_RANGE: all_time
+          LANG_COUNT: 15
+          SHOW_TIME: true
+          SHOW_TOTAL: true
+          SHOW_MASKED_TIME: true
+          STOP_AT_OTHER: false
+
+          # Filtering
+          IGNORED_LANGUAGES: "Binary"
+
+          # Commit
+          COMMIT_MESSAGE: "Updated developer metrics"
+          TARGET_BRANCH: master
+          TARGET_PATH: README.md
+
+          COMMITTER_NAME: GitHubActionBot
+          COMMITTER_EMAIL: action-bot@github.com
+
+          AUTHOR_NAME: YOUR_NAME
+          AUTHOR_EMAIL: YOUR@EMAIL.com
+```
