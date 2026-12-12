@@ -19,7 +19,7 @@ We suggest you check these repo's out:
 + Thank you for checking us out!
 
 # Spotify
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31mzhszcdij7i5lf6n2cj6mnl6li&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false)](https://github.com/kittinan/spotify-github-profile)
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31mzhszcdij7i5lf6n2cj6mnl6li&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false)](https://github.com/kittinan/spotify-github-profile)
 
 # My gists
 [Gists](https://gist.github.com/webbrowser11)
@@ -58,4 +58,4 @@ I was the photographer of the "ducks" backdrop in penguin mod.
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Webbrowser11&icon=0&color=0)](https://visitcount.itsvg.in)\
+[![](https://visitcount.itsvg.in/api?id=Webbrowser11&icon=0&color=0)](https://visitcount.itsvg.in)
